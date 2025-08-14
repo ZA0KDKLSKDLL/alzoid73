@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>الزويد 73</title>
+  <style>
+    body {
+      background-color: #d2b48c; /* حنطي */
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+      direction: rtl;
+    }
+    h1 {
+      margin-bottom: 30px;
+      font-size: 36px;
+    }
+    nav {
+      margin-bottom: 30px;
+    }
+    nav button {
+      background-color: #fff;
+      border: 2px solid #333;
+      border-radius: 6px;
+      padding: 10px 20px;
+      margin: 0 10px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    nav button:hover {
+      background-color: #f0e6d2;
+    }
+    #gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    #gallery img {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <h1>الزويد 73</h1>
+  <p>تصميم زايد فهد الزويد</p>
+
+  <nav>
+    <button onclick="showGallery('alzoid')">الزويد</button>
+    <button onclick="showGallery('abdullah')">العبد الله</button>
+    <button onclick="showGallery('suleiman')">السليمان</button>
+    <button onclick="showGallery('hamad')">الحمد</button>
+    <button onclick="showGallery('mousa')">الموسى</button>
+  </nav>
+
+  <div id="gallery">
+    <!-- هنا تظهر الصور -->
+  </div>
+
+  <script>
+    // مجاميع الصور لكل قائمة - استبدل روابط الصور برابط صورك الخاصة
+    const images = {
+      alzoid: [
+        ' الزويد.mp4 ',
+       ' ز.JPG',
+        
+       
+     
+
+       
+
+        'https://via.placeholder.com/200x150?text=الزويد+1',
+        'https://via.placeholder.com/200x150?text=الزويد+2',
+        'https://via.placeholder.com/200x150?text=الزويد+3'
+      ],
+      abdullah: [
+       ' ع.jpg',
+      ' ع (2).JPG',
+     ' ع (3).jpg',
+    ' ع (4).jpg',
+   ' ع (5).JPG',
+'Screenshot_٢٠٢٤٠٦١٤-١٣٥٥٣٥~2.PNG',
+
+
+        'https://via.placeholder.com/200x150?text=العبد+الله+1',
+        'https://via.placeholder.com/200x150?text=العبد+الله+2',
+        'https://via.placeholder.com/200x150?text=العبد+الله+3'
+      ],
+      suleiman: [
+   ' س (2).jpg',
+  ' س.JPG',
+
+        'https://via.placeholder.com/200x150?text=السليمان+1',
+        'https://via.placeholder.com/200x150?text=السليمان+2',
+        'https://via.placeholder.com/200x150?text=السليمان+3',
+      ],
+      hamad: 
+    [
+     ' حمد.jpg',
+    ' الحمد   ع.jpg',
+   ' الحمد ك.PNG',
+  ' الحمد ب.PNG',
+ ' الحمد.JPG',
+'  ح (11).jpg' ,
+' ح (5).JPG',
+' ح (4).JPG',
+ ' ح خ.JPG',
+' ح (2).JPG',
+ '_لقطة شاشة ٢٠٢٥-٠٨-١٣ في ٢.٣٨.٣٢ م.jpeg.png',
+' ح ح.JPG',
+' ح (2).jpeg',
+' ح (3).jpeg ' ,
+' ح (6).JPG',
+' ح (7).JPG',
+' ح (9).JPG',
+' ح (8).JPG',
+' ح.jpg ',
+
+
+
+    
+
+       
+        'https://via.placeholder.com/200x150?text=الحمد+1',
+        'https://via.placeholder.com/200x150?text=الحمد+2',
+        'https://via.placeholder.com/200x150?text=الحمد+3',
+      ],
+      mousa: [
+       ' م (2).jpg',
+      ' م.jpg',
+        'https://via.placeholder.com/200x150?text=الموسى+1',
+        'https://via.placeholder.com/200x150?text=الموسى+2',
+        'https://via.placeholder.com/200x150?text=الموسى+3'
+      ]
+    };
+
+    // دالة تعرض الصور في div#gallery
+    function showGallery(category) {
+      const gallery = document.getElementById('gallery');
+      gallery.innerHTML = ''; // ننظف المعرض
+
+      images[category].forEach(src => {
+        const img = document.createElement('img');
+        img.src = src;
+        gallery.appendChild(img);
+      });
+    }
+
+    // نعرض صور أول قائمة تلقائيًا عند تحميل الصفحة
+    showGallery('alzoid');
+  </script>
+</body>
+</html>
